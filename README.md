@@ -8,7 +8,7 @@
 ### AI/ML Enthusiast | Python Developer | Problem Solver
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Tejasri986)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/rayi-tejasri-27a593348)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rayi-tejasri-27a593348/)
 
 </div>
 
