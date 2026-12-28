@@ -1,7 +1,5 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,50:312E81,100:0891B2&height=210&section=header&text=TEJASRI&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%2FML%20%7C%20IoT&descAlignY=60&descSize=18"/>
-
 
 <br/>
 <img align="right" width="260"
