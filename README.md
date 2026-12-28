@@ -5,6 +5,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Tejasri+%F0%9F%91%8B;Python+Developer;AI%2FML+Enthusiast;Exploring+IoT+and+Intelligent+Systems;Building+Projects+That+Solve+Real+Problems" />
 
 <br/>
+<img align="right" width="260"
+src="https://raw.githubusercontent.com/Tejasri986/Tejasri986/main/tejasri_particle_avatar.gif"
+alt="Animated Tejasri avatar"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Tejasri986-8B5CF6?style=for-the-badge&logo=github)](https://github.com/Tejasri986)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rayi-tejasri-27a593348/)
