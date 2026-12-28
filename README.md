@@ -81,6 +81,11 @@ A multi-agent software defect diagnosis platform that helps developers investiga
 `Python` `FastAPI` `ChromaDB` `Sentence Transformers` `Supabase`
 
 <br/>
+## LeetCode
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/0iJbok9hpK/)
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/0iJbok9hpK?theme=dark&font=Baloo&ext=heatmap)
 
 [![GitHub Repository](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Tejasri986/intelligent-bug-diagnosis-platform)
 
@@ -101,6 +106,7 @@ A multi-agent software defect diagnosis platform that helps developers investiga
 [![Profile Views](https://komarev.com/ghpvc/?username=Tejasri986&label=PROFILE%20VISITORS&color=0891B2&style=for-the-badge)](https://github.com/Tejasri986)
 
 </div>
+
 
 ---
 
