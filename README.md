@@ -48,21 +48,23 @@ A multi-agent bug analysis platform that performs bug triage, log analysis, dupl
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Tejasri986&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Tejasri986&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=A78BFA"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tejasri986&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Tejasri986&theme=tokyonight&hide_border=true&background=0D1117"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tejasri986&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67E8F9"/>
 
 </div>
 
-## 🐍 Contribution Graph
+---
 
 <div align="center">
 
-![Contribution Snake](https://raw.githubusercontent.com/Tejasri986/Tejasri986/output/github-snake-dark.svg)
+### ✨ Building. Learning. Growing.
+
+![Profile Views](https://komarev.com/ghpvc/?username=Tejasri986&color=blueviolet&style=for-the-badge)
 
 </div>
+
+
 
 ---
 
