@@ -2,7 +2,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,50:312E81,100:0891B2&height=210&section=header&text=TEJASRI&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%2FML%20%7C%20IoT&descAlignY=60&descSize=18"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Tejasri+%F0%9F%91%8B;Python+Developer;AI%2FML+Enthusiast;Exploring+IoT+and+Intelligent+Systems;Building+Projects+That+Solve+Real+Problems" />
 
 <br/>
 <img align="right" width="260"
